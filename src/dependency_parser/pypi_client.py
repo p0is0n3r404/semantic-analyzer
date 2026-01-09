@@ -254,11 +254,41 @@ class PyPIClient:
         for req in requires_dist:
             # Extra marker'ları kontrol et (dev, test, etc.)
             if 'extra ==' in req:
-                dev_deps.append(req.split(';')[0].strip())
+                dep_name = self._extract_package_name(req.split(';')[0].strip())
+                if dep_name:
+                    dev_deps.append(dep_name)
             else:
-                runtime_deps.append(req.split(';')[0].strip())
+                dep_name = self._extract_package_name(req.split(';')[0].strip())
+                if dep_name:
+                    runtime_deps.append(dep_name)
         
         return {
             'runtime': runtime_deps,
             'dev': dev_deps
         }
+    
+    def _extract_package_name(self, requirement_string: str) -> Optional[str]:
+        """
+        Requirement string'inden sadece paket adını çıkar
+        
+        Örnekler:
+            'requests>=2.28.0' -> 'requests'
+            'urllib3<3,>=1.21.1' -> 'urllib3'
+            'certifi>=2017.4.17' -> 'certifi'
+        
+        Args:
+            requirement_string: Requirement string (e.g., 'package>=1.0.0')
+            
+        Returns:
+            Paket adı veya None
+        """
+        import re
+        
+        # Version constraint karakterlerini bul ve ondan önce kes
+        # Constraint karakterleri: <, >, =, !, ~, ^, [, space
+        match = re.match(r'^([a-zA-Z0-9\-_.]+)', requirement_string)
+        if match:
+            return match.group(1)
+        
+        return None
+
