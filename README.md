@@ -2,6 +2,17 @@
 
 ![Semantic Dependency Analyzer Banner](./banner.png)
 
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Status](https://img.shields.io/badge/Status-Active-success)
+![Platform](https://img.shields.io/badge/Platform-PyPI%20%7C%20NPM-orange)
+
+**Topics**: `security` • `devsecops` • `malware-detection` • `python` • `npm` • `pypi` • `behavioral-analysis` • `supply-chain-security` • `dependency-analysis` • `ast-analysis`
+
+</div>
+
 **Davranışsal Analiz ile Kötü Amaçlı Paket Tespiti**
 
 Modern bir DevSecOps aracı - PyPI ve NPM paketlerindeki kötü amaçlı kodları imza tabanlı tarama yerine **davranışsal analiz** ile tespit eder.
