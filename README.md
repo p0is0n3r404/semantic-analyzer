@@ -275,4 +275,4 @@ MIT License - Detaylar için `LICENSE` dosyasına bakın
 
 ---
 
-**⚡ Made with Antigravity AI**
+**⚡ Developer p0is0n3r404**
