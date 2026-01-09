@@ -269,9 +269,7 @@ MIT License - Detaylar için `LICENSE` dosyasına bakın
 
 ## 📞 İletişim
 
-- Issues: GitHub Issues
-- Email: [Your Email]
-- Twitter: [@YourHandle]
+- Telegram: @p0is0n3r404
 
 ---
 
