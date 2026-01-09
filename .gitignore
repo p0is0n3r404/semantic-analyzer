@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Cache
+.cache/
+*.cache
+.pytest_cache/
+.mypy_cache/
+
+# Logs
+*.log
+semantic_analyzer.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports
+*.json
+!requirements.txt
+!banner.png
+!cli_example.png
+
+# Sensitive
+.env
+*.key
+api_keys.txt
