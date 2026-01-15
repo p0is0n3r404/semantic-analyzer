@@ -186,33 +186,6 @@ if 'vmware' in platform.platform().lower():
     # VM'de çalışmıyor gibi davran
 ```
 
-## 📁 Proje Yapısı
-
-```
-semantic-analyzer/
-├── src/
-│   ├── dependency_parser/
-│   │   ├── pypi_client.py       # PyPI entegrasyonu
-│   │   ├── npm_client.py        # NPM entegrasyonu
-│   │   ├── parser.py            # Ana parser
-│   │   └── extractor.py         # Dosya extractor
-│   ├── analyzers/
-│   │   ├── ast_analyzer.py      # AST analizi
-│   │   ├── diff_engine.py       # Versiyon diff'i
-│   │   ├── behavioral_scorer.py # Risk skorlama
-│   │   ├── ai_integration.py    # LLM entegrasyonu
-│   │   ├── evasion_detector.py  # Anti-evasion
-│   │   ├── false_positive_filter.py  # FP filtreleme
-│   │   ├── transitive_scanner.py     # Derin tarama
-│   │   └── semantic_analyzer.py      # Ana analyzer
-│   └── utils/
-│       ├── logger.py            # Renkli logging
-│       └── cache.py             # Önbellekleme
-├── main.py                      # CLI arayüzü
-├── test_parser.py              # Test CLI
-└── requirements.txt
-```
-
 ## 🔧 Geliştirme
 
 ### Test Paketleri
